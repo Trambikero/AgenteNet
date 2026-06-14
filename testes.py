@@ -1,5 +1,5 @@
 import pytest
-from calculadora import somar, subtrair, multiplicar, dividir
+from calculadora import somar, subtrair, multiplicar, dividir, modulo
 
 
 def test_somar():
@@ -25,3 +25,13 @@ def test_dividir():
 def test_dividir_por_zero():
     with pytest.raises(ValueError):
         dividir(5, 0)
+
+
+def test_modulo():
+    assert modulo(10, 3) == 1
+    assert modulo(9, 3) == 0
+
+
+def test_modulo_por_zero():
+    with pytest.raises(ValueError):
+        modulo(5, 0)

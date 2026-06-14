@@ -16,6 +16,7 @@ python calculadora.py
 | `subtrair`    | Subtrai dois números    |
 | `multiplicar` | Multiplica dois números |
 | `dividir`     | Divide dois números     |
+| `modulo`      | Resto da divisão        |
 
 ## Testes
 
